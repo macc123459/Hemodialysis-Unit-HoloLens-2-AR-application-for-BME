@@ -1,0 +1,62 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 0
+    path: Assets/Scenes/S1_WelcomePage.unity
+    guid: 5a8027abf8c4db24faef353f19c348e2
+  - enabled: 0
+    path: Assets/Scenes/HoloLens2MainPage.unity
+    guid: 082aa3b95d44cce42afd2f5581c9c71e
+  - enabled: 0
+    path: Assets/Scenes/MainPage.unity
+    guid: bb9880ab4c167384bb8d5798995f239d
+  - enabled: 0
+    path: Assets/Scenes/S4.0_PdfReader.unity
+    guid: b2530e980313da14aa2dd7eef596e7a0
+  - enabled: 0
+    path: Assets/Scenes/S3.0_PM_Overview.unity
+    guid: e62e7095c3239fd4185751042d09a84b
+  - enabled: 0
+    path: Assets/Scenes/S3.05_5Train.unity
+    guid: b877bad96f5513942ba049937a95f7bb
+  - enabled: 0
+    path: Assets/Scenes/S3.1PM_Training.unity
+    guid: 11841dfdb53ef6d4e998e5e96c373453
+  - enabled: 0
+    path: Assets/Scenes/Scene3.unity
+    guid: 5eab49489a026ad42b404dfb8a96f2eb
+  - enabled: 0
+    path: Assets/Scenes/Scene2.unity
+    guid: 1276149f13410b74e8df6edf853d6e48
+  - enabled: 0
+    path: Assets/Scenes/Scene4.unity
+    guid: 22aa4efd483900643a36410c94d56455
+  - enabled: 0
+    path: Assets/Scenes/Scene0.unity
+    guid: 88bb88bc936b19f469fa17e3f28a56fb
+  - enabled: 0
+    path: Assets/Scenes/S2_ScanScene.unity
+    guid: b53925843ba63d7459fbda181f6241f0
+  - enabled: 1
+    path: Assets/Scenes/S4.0_PUN.unity
+    guid: 2fe8bab9bc3763841a132172fc25d2ea
+  - enabled: 0
+    path: Assets/Scenes/S3.2PM_Training2.unity
+    guid: 37e9bc97177e82b4da554c7615d8085b
+  - enabled: 0
+    path: Assets/Scenes/Scene_WebRTC/MRWebRTC_Test.unity
+    guid: 884517670502e4342a66fb75cbf808a1
+  - enabled: 0
+    path: Assets/Scenes/Scene_WebRTC/Desk_Test_Web.unity
+    guid: e526739a73733df449b68ca9878910e5
+  - enabled: 0
+    path: Assets/Scenes/NewS3.1PM_Training2 1.unity
+    guid: 0b8b9d526392d3c40882211bd2435612
+  m_configObjects:
+    com.unity.xr.arfoundation.simulation_settings: {fileID: 11400000, guid: 5a59ff3815c59a847bb2f8b83ac7f4d0, type: 2}
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: 4c7fea87590d90d449e6ca7ca069d454, type: 2}
+    com.unity.xr.openxr.settings4: {fileID: 11400000, guid: 88a7730e1a91afe43b581b75f5deb379, type: 2}
